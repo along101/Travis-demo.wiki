@@ -1,1 +1,1 @@
-this is a foot yzl
+Copyright 2018-2018 yzl, Inc.
